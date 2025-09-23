@@ -6,10 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>City of Sedona</title>
     <link rel="icon" type="image/png" href="images/favicons/32x32.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap"
-      rel="stylesheet">
     <link rel="stylesheet" href="styles/style.css">
   </head>
 
@@ -17,7 +13,7 @@
     <div class="page__container">
 
       <header class="page__header">
-        <a class="page__header-logo">
+        <a class="page__header-logo page__header-logo--index">
           <img class="logo" src="images/logos/logo.svg" width="140" height="70"
             alt="Логотип турагенства «Sity of Sedona»">
         </a>
@@ -39,7 +35,8 @@
             <li class="navigation__item-icon">
               <a class="navigation__link-icon navigation__link-icon--search" href="#">
                 <span class="visually-hidden">Поиск</span>
-                <svg class="navigation__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"><path d="m19.5 18.008-3.7-3.68c1-1.292 1.7-2.983 1.7-4.872 0-4.376-3.6-7.956-8-7.956s-8 3.68-8 8.055c0 4.376 3.6 7.956 8 7.956 1.8 0 3.5-.597 4.9-1.69l3.7 3.679 1.4-1.492Zm-10-2.486c-3.3 0-6-2.685-6-5.967 0-3.282 2.7-5.967 6-5.967s6 2.685 6 5.967c0 3.282-2.7 5.967-6 5.967Z"/></svg>
+                <svg class="navigation__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" >
+                  <path d="m19.5 18.008-3.7-3.68c1-1.292 1.7-2.983 1.7-4.872 0-4.376-3.6-7.956-8-7.956s-8 3.68-8 8.055c0 4.376 3.6 7.956 8 7.956 1.8 0 3.5-.597 4.9-1.69l3.7 3.679 1.4-1.492Zm-10-2.486c-3.3 0-6-2.685-6-5.967 0-3.282 2.7-5.967 6-5.967s6 2.685 6 5.967c0 3.282-2.7 5.967-6 5.967Z"/></svg>
               </a>
             </li>
 
@@ -52,9 +49,7 @@
             </li>
           </ul>
 
-          <a class="navigation__reserve-button button button--link" href="#">Хочу сюда!
-            <span class="visually-hidden">Забронировать</span>
-          </a>
+          <a class="navigation__reserve-button button button--link" href="#">Хочу сюда!</a>
         </nav>
 
       </header>
@@ -70,9 +65,8 @@
 
         <section class="advantages">
           <h2 class="visually-hidden">Преимущества поездки в Седону</h2>
-          <p class="advantages__title title title--uppercase">Седона — небольшой городок в Аризоне, заслуживающий
-            большего!</p>
-          <p class="advantages__subtitle subtitle">Рассмотрим причины, по которым Седона круче, чем Гранд-Каньон!</p>
+          <p class="advantages__title title title--uppercase">Седона — небольшой городок в Аризоне, заслуживающий большего!</p>
+          <p class="advantages__subtitle subtitle subtitle--nowrap">Рассмотрим причины, по которым Седона круче, чем Гранд-Каньон!</p>
 
           <ul class="advantages__list">
             <li class="advantages__item">
@@ -83,7 +77,7 @@
                   Настоящий городок</h3>
                 <p
                   class="advantages__subtitle advantages__item-subtitle subtitle subtitle--small subtitle--color-light">
-                  Седона — не аттракцион для туристов, там течёт своя жизнь</p>
+                  Седона — не аттракцион для туристов, там течёт своя  жизнь</p>
               </div>
 
               <img class="advantages__img image" src="pictures/index/photo-1.jpg" width="800" height="385"
@@ -95,8 +89,7 @@
               <div class="advantages__column">
                 <h3 class="advantages__title advantages__item-title title title--small title--uppercase">Небольшая
                   площадь</h3>
-                <p class="advantages__subtitle advantages__item-subtitle subtitle subtitle--small">Все
-                  достопримечательности находятся очень близко</p>
+                <p class="advantages__subtitle advantages__item-subtitle subtitle subtitle--small">Все достопримечательности находятся очень близко</p>
               </div>
             </li>
 
@@ -104,8 +97,7 @@
               <div class="advantages__column">
                 <h3 class="advantages__title advantages__item-title title title--small title--uppercase">Красивая дорога
                 </h3>
-                <p class="advantages__subtitle advantages__item-subtitle subtitle subtitle--small">Ехать в Седону из
-                  Лас-Вегаса совсем не скучно!</p>
+                <p class="advantages__subtitle advantages__item-subtitle subtitle subtitle--small subtitle--nowrap">Ехать в Седону из Лас-Вегаса<br> совсем не скучно!</p>
               </div>
             </li>
 
@@ -113,8 +105,7 @@
               <div class="advantages__column">
                 <h3 class="advantages__title advantages__item-title title title--small title--uppercase">Мало туристов
                 </h3>
-                <p class="advantages__subtitle advantages__item-subtitle subtitle subtitle--small">Большинство едет в
-                  Гранд Каньон и толпится там</p>
+                <p class="advantages__subtitle advantages__item-subtitle subtitle subtitle--small">Большинство едет в Гранд Каньон и толпится там</p>
               </div>
             </li>
 
@@ -123,10 +114,11 @@
               <div class="advantages__column">
                 <h3
                   class="advantages__title advantages__item-title title title--small title--color-light title--uppercase">
-                  Там есть<br> мост дьявола</h3>
+                  Там есть<br>мост дьявола</h3>
                 <p
                   class="advantages__subtitle advantages__item-subtitle subtitle subtitle--small subtitle--color-light">
-                  Да, по нему можно пройти! Если вы осмелитесь, разумеется</p>
+                  Да, по нему можно пройти!
+                  Если вы осмелитесь, разумеется</p>
               </div>
 
               <img class="advantages__img image" src="pictures/index/photo-2.jpg" width="800" height="385"
@@ -153,8 +145,7 @@
 
             <li class="service__item">
               <h3 class="service__item-title service__item-title--food title title--small">Еда</h3>
-              <p class="service__item-subtitle subtitle subtitle--small">Всегда заказывайте <br>топовый фирменный
-                бургер, <br>вы не разочаруетесь!</p>
+              <p class="service__item-subtitle subtitle subtitle--small">Всегда заказывайте <br>топовый фирменный бургер, <br>вы не разочаруетесь!</p>
             </li>
 
             <li class="service__item">
@@ -182,12 +173,12 @@
 
             <label class="subscribe__label" for="email" >
               <input class="subscribe__input" type="email" id="email" name="email" placeholder="Ваш e-mail" autocomplete="on" required>
+              <span class="visually-hidden">Укажите ваш email</span>
             </label>
 
             <button class="subscribe__button button button--button button--big" type="submit">Подписаться</button>
 
           </form>
-
         </section>
       </main>
 
@@ -243,7 +234,7 @@
         <a class="main-footer__link-logo" href="https://htmlacademy.ru/study">
 
           <svg class="logo" xmlns="http://www.w3.org/2000/svg" width="115" height="34" fill="currentColor"
-            viewBox="0 0 115 34">
+            viewBox="0 0 115 34" role="img" aria-label="Логотип компании HTMLAcademy">
             <path
               d="M0 13.2564v2.6h2.5v-2.6H0ZM11.6 4.85645c-1.6 0-2.8.7-3.6 1.7h-.1V.356445h-2V15.8564h2v-5.3c0-2.09995 1.3-3.59995 3.3-3.59995 1.8 0 2.9 1.4 2.9 3.19995v5.7h2V9.75644c.1-3-1.8-4.89999-4.5-4.89999ZM26.6 5.15645h-4.8v-3.7h-2v3.8h-1.9v2h1.9v5.99995c0 1.7 1 2.7 2.7 2.7h4.1v-2h-3.7c-.7 0-1.1-.4-1.1-1.1V7.15645h4.8v-2ZM41.1 4.95645c-1.6 0-2.9.79999-3.5 2.1h-.1c-.6-1.2-1.8-2.1-3.4-2.1-1.4 0-2.5.8-3.1 1.8h-.1v-1.6H29V15.7564h2v-5.4c0-1.99995 1-3.49995 2.6-3.49995 1.5 0 2.4 1 2.4 2.6v6.29995h2v-5.6c0-2.39995 1.4-3.29995 2.6-3.29995 1.5 0 2.4 1 2.4 2.6v6.29995h2V9.25644c.1-2.5-1.4-4.29999-3.9-4.29999ZM47.8 13.0564c0 1.7 1 2.7 2.8 2.7h2v-2h-1.7c-.7 0-1.1-.4-1.1-1.1V.356445h-2V13.0564ZM28.9 20.0564c-.9-1.1-2.2-1.8-3.9-1.8-3.1 0-5.4 2.3-5.4 5.6s2.3 5.6 5.4 5.6c1.8 0 3-.8 3.8-1.9h.1v1.6h2v-10.6h-2v1.5Zm-3.6 7.4c-2.2 0-3.6-1.6-3.6-3.6s1.4-3.6 3.6-3.6 3.6 1.6 3.6 3.6c0 1.9-1.4 3.6-3.6 3.6ZM44.2 22.3564c-.5-2.4-2.6-4.1-5.4-4.1-3.4 0-5.6 2.5-5.6 5.6 0 3.1 2.2 5.6 5.6 5.6 2.8 0 4.9-1.8 5.4-4.2h-2.1c-.4 1.3-1.7 2.3-3.3 2.3-2.2 0-3.6-1.6-3.6-3.6s1.4-3.6 3.6-3.6c1.6 0 2.8 1 3.3 2.2h2.1v-.2ZM55.1 20.0564c-.9-1.1-2.2-1.8-3.9-1.8-3.1 0-5.4 2.3-5.4 5.6s2.3 5.6 5.4 5.6c1.8 0 3-.8 3.8-1.9h.1v1.6h2v-10.6h-2v1.5Zm-3.6 7.4c-2.2 0-3.6-1.6-3.6-3.6s1.4-3.6 3.6-3.6 3.6 1.6 3.6 3.6c0 1.9-1.5 3.6-3.6 3.6ZM68.7 20.1564c-.9-1.1-2.2-1.9-3.9-1.9-3.1 0-5.4 2.3-5.4 5.6s2.2 5.6 5.4 5.6c1.7 0 3-.8 3.8-1.8h.1v1.5h2v-15.4h-2v6.4Zm-3.6 7.3c-2.2 0-3.6-1.6-3.6-3.6s1.4-3.6 3.6-3.6 3.6 1.6 3.6 3.6c-.1 2-1.5 3.6-3.6 3.6ZM78.3 18.2564c-3.3 0-5.5 2.5-5.5 5.6 0 3 2.1 5.6 5.5 5.6 2.5 0 4.5-1.3 5.2-3.6h-2.1c-.5 1-1.6 1.6-3 1.6-1.9 0-3.3-1.3-3.4-2.9h8.8c.2-3.6-2-6.3-5.5-6.3Zm0 1.9c1.7 0 3 1 3.3 2.6h-6.5c.3-1.5 1.5-2.6 3.2-2.6ZM98.2 18.2564c-1.6 0-2.9.8-3.6 2h-.1c-.6-1.2-1.8-2-3.4-2-1.4 0-2.5.7-3.1 1.8v-1.5h-1.9v10.6h2v-5.4c0-2 1-3.4 2.6-3.5 1.5 0 2.4 1 2.4 2.6v6.3h2v-5.6c0-2.4 1.4-3.3 2.6-3.3 1.5 0 2.4 1 2.4 2.6v6.3h2v-6.5c.1-2.6-1.4-4.4-3.9-4.4ZM109.4 27.3564l-3.6-8.9h-2.2l4.8 11.6c-.3.9-.7 1.2-1.7 1.2h-2.5v2h2.5c1.8 0 2.8-.8 3.5-2.6l4.7-12.2h-2.1l-3.4 8.9Z" />
           </svg>
@@ -252,8 +243,7 @@
     </div>
 
     <!-- Для отображения модального окна нужно удалить класс hide-element -->
-
-    <div class="modal ">
+    <div class="modal hide-element">
       <div class="modal__container">
 
         <button class="modal__close-button" type="button">
@@ -268,9 +258,7 @@
             <label class="form__label label label--check-in" for="check-in-date">Дата заезда:</label>
             <p class="form__input-container input">
               <input class="form__input input__check-in" type="text" id="check-in-date" name="check-in-date" value="27 апреля 2020" placeholder="Укажите дату" autofocus required>
-              <span class="visually-hidden">Введите дату заезда в гостиницу</span>
               <span class="input__message input__message--error">Мы не можем отправить вас в прошлое</span>
-
               <svg class="input__icon input__icon--calendar" width="20" height="21" viewBox="0 0 20 21" fill="none"
                 xmlns="http://www.w3.org/2000/svg">
                 <g opacity="0.3">
@@ -314,7 +302,6 @@
             <label class="form__label label label--check-out" for="check-out-date">Дата выезда:</label>
             <p class="form__input-container input">
               <input class="form__input input__check-out" type="text" name="check-out-date" id="check-out-date" value="1 сентября 2023" placeholder="Укажите дату" required>
-              <span class="visually-hidden">Введите дату выезда из гостиницы</span>
               <span class="input__message input__message--info">На эти даты есть свободные номера. Пока есть.</span>
               <svg class="input__icon input__icon--calendar" width="20" height="21" viewBox="0 0 20 21" fill="none"
                 xmlns="http://www.w3.org/2000/svg">
@@ -367,7 +354,6 @@
                 <span class="visually-hidden">Удалить одного взрослого</span>
               </button>
 
-
               <input class="form__input input__adults" type="number" name="adults-number" id="adults-number" value="2" placeholder="1"  min="0" max="100" step="1">
 
               <button class="input__button input__button--plus" type="button">
@@ -375,24 +361,29 @@
                   xmlns="http://www.w3.org/2000/svg">
                   <path d="M17 9H11V3H9V9H3V11H9V17H11V11H17V9Z" />
                 </svg>
-              <span class="visually-hidden">Добавить одного взрослого</span>
+                <span class="visually-hidden">Добавить одного взрослого</span>
               </button>
            </p>
 
-            <label class="form__label label label--children" for="children-number">Дети:
-              <span class="tooltip">
+           <div class="form__tooltip-container">
+            <label class="form__label label label--children" for="children-number">Дети:</label>
+
+            <span class="tooltip">
                 <button class="tooltip__toggle" type="button">
                   <svg class="tooltip__toggle-icon" width="20" height="20" viewBox="0 0 20 20" fill="none"
                     xmlns="http://www.w3.org/2000/svg" role="tooltip">
                     <path fill-rule="evenodd" clip-rule="evenodd" d="M9 4H11V6H9V4ZM11 16H9V7H11V16Z" fill="white" />
                   </svg>
                 </button>
-                <span class="tooltip__info">Укажите количество детей, которые будут с вами, возраст которых от 6 до 18 лет. Дети до 6 лет размещаются бесплатно.</span>
-              </span>
 
-            </label>
+                <span class="tooltip__info">
+                  <span class="tooltip__info-wrapper">Укажите количество детей, которые будут с вами, возраст которых от 6 до 18 лет. Дети до 6 лет размещаются бесплатно.</span>
+                </span>
 
-            <p class="form__input-container input">
+            </span>
+          </div>
+
+          <p class="form__input-container input">
               <button class="input__button input__button--minus" type="button">
                 <svg class="input__icon-minus" width="20" height="20" viewBox="0 0 20 20" fill="currentColor"
                   xmlns="http://www.w3.org/2000/svg">
