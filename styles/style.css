@@ -79,10 +79,6 @@ html {
   text-transform: uppercase;
 }
 
-.subtitle--nowrap {
-  white-space: nowrap;
-}
-
 .subtitle {
   font-size: 22px;
   line-height: 26px;
@@ -247,7 +243,7 @@ html {
 .navigation__link {
   display: block;
   padding-top: 20px;
-  padding-bottom: 20px;
+  padding-bottom: 18px;
   font-family: inherit;
   font-size: 20px;
   line-height: inherit;
@@ -324,6 +320,7 @@ html {
 
 .navigation__reserve-button {
   min-width: 160px;
+  max-width: 180px;
   align-self: center;
 }
 
@@ -352,7 +349,7 @@ html {
 
 /* promo */
 .promo {
-  min-height: 484px;
+  min-height: 485px;
   padding-top: 50px;
   text-align: center;
   background-color: #344b51;
@@ -374,7 +371,7 @@ html {
 }
 
 .advantages__subtitle {
-  max-width: 651px;
+  max-width: 660px;
   margin: 0 auto 90px;
 }
 
@@ -396,7 +393,7 @@ html {
 
 .advantages__column {
   max-width: 400px;
-  padding: 114px 85px 111px;
+  padding: 114px 83px 111px;
   text-align: center;
 }
 
@@ -1416,6 +1413,7 @@ html {
   min-height: 60px;
   margin-right: 8px;
   margin-bottom: 10px;
+  padding: 0 10px;
   display: flex;
   justify-content: center;
   align-items: center;
